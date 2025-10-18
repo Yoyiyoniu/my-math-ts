@@ -1,4 +1,3 @@
-import pitagoras from "./math/pitagoras";
+import { unitaryVector } from "./math/unitaryVectors";
 
-const p = pitagoras(10, 20, 10)
-console.log(p)
+console.log(unitaryVector({ v1: { x: Math.sqrt(2), y: 2 }, norma: 2 }));
